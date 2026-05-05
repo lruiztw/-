@@ -1,0 +1,14 @@
+{
+  "name": "opencloud-modpack",
+  "channel": "stable",
+  "version": "1.0.0",
+  "generated_at": "2026-05-05T00:00:00Z",
+  "files": [
+    {
+      "path": "mods/example-mod.jar",
+      "url": "https://github.com/OpenCloudTeam/opencloud-mc-pack/releases/download/v1.0.0/example-mod.jar",
+      "sha256": "replace_with_real_sha256",
+      "size": 123456
+    }
+  ]
+}
