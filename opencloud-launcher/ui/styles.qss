@@ -1,0 +1,33 @@
+QWidget {
+  background-color: #0d1117;
+  color: #e6edf3;
+  font-family: Inter, Segoe UI, sans-serif;
+}
+QLabel#title {
+  font-size: 26px;
+  font-weight: 700;
+}
+QPushButton {
+  background: #238636;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 16px;
+}
+QPushButton:hover {
+  background: #2ea043;
+}
+QComboBox, QLineEdit, QSpinBox {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 8px;
+}
+QProgressBar {
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  text-align: center;
+}
+QProgressBar::chunk {
+  background-color: #1f6feb;
+  border-radius: 8px;
+}
