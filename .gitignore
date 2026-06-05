@@ -1,0 +1,38 @@
+# OS files
+Thumbs.db
+*.DS_Store
+desktop.ini
+
+# Minecraft cache
+*.log
+crash-reports/
+debug/
+downloads/
+dynamic-resource-pack-cache/
+logs/
+saves/
+screenshots/
+servers.dat*
+usercache.json
+usernamecache.json
+command_history.txt
+*.txt
+
+# Mod cache
+mods/mcef-cache/
+config/yes_steve_model/cache/
+config/yes_steve_model/export/
+config/yes_steve_model/custom/
+config/spark/tmp/
+config/spark/tmp-client/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Git
+*.orig
+*.bak
